@@ -1203,6 +1203,14 @@ vendor/etc/init/android.hardware.identity-service-qti.rc
 vendor/etc/vintf/manifest/manifest_identity_credential.xml
 vendor/lib64/libqtiidentitycredential.so
 
+# Init
+vendor/bin/init.crda.sh
+vendor/bin/init.mdm.sh
+vendor/bin/init.qcom.class_core.sh
+vendor/bin/init.qcom.coex.sh
+vendor/bin/init.qcom.efs.sync.sh
+vendor/bin/init.qcom.sdio.sh
+
 # Kernel
 vendor/bin/early_eth.sh
 vendor/bin/init.kernel.early_boot-memory.sh
