@@ -253,7 +253,7 @@ vendor/lib64/libbtnv.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so
 vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so
 vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so
-vendor/lib64/vendor.qti.hardware.fm@1.0.so
+vendor/lib64/vendor.qti.hardware.fm@1.0.so:vendor/lib64/vendor.qti.hardware.fm@1.0_vendor.so;FIX_SONAME
 
 # CNE
 vendor/app/CACertService/CACertService.apk
@@ -1367,9 +1367,6 @@ vendor/lib64/vendor.qti.hardware.power.powermodule-V1-ndk.so
 vendor/bin/pm-proxy
 vendor/bin/pm-service
 vendor/lib64/libperipheral_client.so
-
-# Power
-vendor/etc/powerhint.xml
 
 # Public Libraries
 vendor/etc/public.libraries.txt
