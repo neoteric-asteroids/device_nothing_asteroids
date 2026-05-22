@@ -6,4 +6,7 @@
 
     <!-- Position of the volume dialog on screen. 19 corresponds to LEFT|CENTER_VERTICAL -->
     <integer name="volume_dialog_gravity">19</integer>
+
+    <!-- Whether or not long-pressing on keyguard will display a shortcut to customize lockscreen -->
+    <bool name="long_press_keyguard_customize_lockscreen_enabled">false</bool>
 </resources>
