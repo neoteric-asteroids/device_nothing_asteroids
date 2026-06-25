@@ -411,8 +411,6 @@ PRODUCT_VENDOR_PROPERTIES += \
     vendor.gatekeeper.is_security_level_spu=0
 
 # Lineage Health
-$(call soong_config_set,lineage_health,charging_control_charging_path,/proc/charger/usb_charger_en)
-
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
 
