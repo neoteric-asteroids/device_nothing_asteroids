@@ -633,6 +633,7 @@ PRODUCT_VENDOR_PROPERTIES += \
 # Soong
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
+    hardware/qcom/wlan \
     hardware/nothing \
     kernel/nothing/sm7635 \
     hardware/qcom/wlan/qcwcn
