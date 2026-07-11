@@ -580,6 +580,7 @@ TARGET_COMMON_QTI_COMPONENTS := \
     init \
     perf \
     telephony \
+    wfd \
     wlan
 
 # Ramdisk
