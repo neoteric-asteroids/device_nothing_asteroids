@@ -5,7 +5,6 @@
 
 #include "Vibrator.h"
 
-#include <cutils/properties.h>
 #include <inttypes.h>
 #include <log/log.h>
 
