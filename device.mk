@@ -636,7 +636,8 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/qcom/wlan \
     hardware/nothing \
     kernel/nothing/sm7635 \
-    hardware/qcom/wlan/qcwcn
+    hardware/qcom/wlan/qcwcn \
+    hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib
 
 # Storage
 PRODUCT_CHARACTERISTICS := nosdcard
