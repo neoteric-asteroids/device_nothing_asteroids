@@ -332,9 +332,12 @@ PRODUCT_PACKAGES += \
     fastbootd
 
 # Glyph
+$(call soong_config_set,nothing_glyph,device,phone3a)
+
 PRODUCT_PACKAGES += \
-    GlyphAdapter \
-    ParanoidGlyphPhone3a
+    android.hardware.lights-service.glyph \
+    ParanoidGlyph \
+    ParanoidGlyphPhone3aProRes
 
 # GPS
 PRODUCT_COPY_FILES += \
