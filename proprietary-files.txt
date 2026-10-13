@@ -1550,7 +1550,6 @@ vendor/etc/sensors/config/volcano_sx932x_0.json
 vendor/etc/sensors/config/volcano_tmd2755_0.json
 vendor/etc/sensors/config/volcano_vertigo_lsm6dso_0.json
 vendor/etc/sensors/config/volcano_vertigo_mmc56x3x_0.json
-vendor/etc/sensors/hals.conf
 vendor/etc/sensors/sns_reg_config
 vendor/etc/vintf/manifest/vendor.noth.hardware.sensor.sensor_extension-service.xml
 vendor/lib64/libqsh.so
