@@ -485,6 +485,9 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.build.nothing.feature.diff.product.AsteroidsProTUR=0x20100000000000000000000000L \
     ro.build.nothing.feature.diff.product.AsteroidsTUR=0x20000000000000000000000000L
 
+# nt-fwk
+$(call inherit-product, hardware/nothing/nt-fwk/nt-fwk.mk)
+
 # OEM Unlock
 PRODUCT_VENDOR_PROPERTIES += \
     ro.oem_unlock_supported=1
