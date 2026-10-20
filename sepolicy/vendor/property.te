@@ -4,5 +4,8 @@ vendor_internal_prop(vendor_fingerprint_prop)
 # NFC
 vendor_internal_prop(vendor_nfc_prop)
 
+# Nothing feature
+type vendor_nothing_feature_prop, property_type, vendor_property_type, vendor_public_property_type;
+
 # Secure Element
 vendor_internal_prop(vendor_secure_element_prop)
