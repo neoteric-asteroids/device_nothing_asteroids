@@ -104,9 +104,6 @@ TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/config.fs
 # Graphics
 TARGET_USES_VULKAN := true
 
-# Init
-TARGET_INIT_VENDOR_LIB := //$(DEVICE_PATH):libinit_asteroids
-
 # Kernel
 BOARD_KERNEL_CMDLINE := \
     firmware_class.path=/vendor/firmware,/vendor/firmware_mnt/image \
@@ -174,6 +171,9 @@ TARGET_KERNEL_EXT_MODULES := \
 
 # Lineage Health
 TARGET_HEALTH_CHARGING_CONTROL_CHARGING_PATH := /proc/charger/usb_charger_en
+
+# ODM Properties
+TARGET_ODM_PROP += $(DEVICE_PATH)/odm.prop
 
 # Partitions
 BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := odm product system system_dlkm system_ext vendor vendor_dlkm
