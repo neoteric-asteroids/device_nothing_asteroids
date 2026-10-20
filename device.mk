@@ -471,6 +471,20 @@ PRODUCT_PACKAGES += \
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     persist.vendor.data.mode=concurrent
 
+# Nothing features
+PRODUCT_SYSTEM_EXT_PROPERTIES += \
+    ro.build.nothing.feature.base=0x600800001004458438124a040106b4247b97ffL \
+    ro.build.nothing.feature.diff.device.Asteroids=0x240001a38fc01acc038d140ad44002d0842080L \
+    ro.build.nothing.feature.diff.plus.Asteroids=0x4000000000000000000000L \
+    ro.build.nothing.feature.diff.product.AsteroidsEEA=0x8000000000000000000000L \
+    ro.build.nothing.feature.diff.product.AsteroidsIND=0x10000000000000000000000L \
+    ro.build.nothing.feature.diff.product.AsteroidsJPN=0x120000000000000000000000L \
+    ro.build.nothing.feature.diff.product.AsteroidsPro=0x100000000000000000000000L \
+    ro.build.nothing.feature.diff.product.AsteroidsProEEA=0x108000000000000000000000L \
+    ro.build.nothing.feature.diff.product.AsteroidsProIND=0x10000000000000000000000L \
+    ro.build.nothing.feature.diff.product.AsteroidsProTUR=0x20100000000000000000000000L \
+    ro.build.nothing.feature.diff.product.AsteroidsTUR=0x20000000000000000000000000L
+
 # OEM Unlock
 PRODUCT_VENDOR_PROPERTIES += \
     ro.oem_unlock_supported=1
