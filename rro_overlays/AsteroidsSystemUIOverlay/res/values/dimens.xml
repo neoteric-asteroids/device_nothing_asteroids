@@ -26,6 +26,7 @@
     <dimen name="keyguard_affordance_shake_amplitude">4dp</dimen>
 
     <!-- The offset of the keyguard bottom area icon view from respective edges. -->
-    <dimen name="keyguard_affordance_horizontal_offset">28dp</dimen>
-    <dimen name="keyguard_affordance_vertical_offset">44dp</dimen>
+    <dimen name="keyguard_affordance_horizontal_offset">24dp</dimen>
+    <dimen name="keyguard_affordance_vertical_offset">18dp</dimen>
+
 </resources>
