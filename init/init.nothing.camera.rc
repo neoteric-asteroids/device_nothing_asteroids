@@ -1,0 +1,6 @@
+# NTCamera needs a nonempty model name to save photos.
+on property:ro.boot.pbid=Pro
+    setprop ro.product.brand_device_name "Nothing Phone (3a) Pro"
+
+on property:ro.boot.pbid=Base
+    setprop ro.product.brand_device_name "Nothing Phone (3a)"

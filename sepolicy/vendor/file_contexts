@@ -1,18 +1,47 @@
 # Camera
+/vendor/bin/hw/vendor\.noth\.hardware\.camera-service               u:object_r:hal_camera_default_exec:s0
+/vendor/lib/rfsa/adsp/libarc_htp_driver_skel\.so                    u:object_r:same_process_hal_file:s0
+/vendor/lib/rfsa/adsp/libQnnHtpV73\.so                              u:object_r:same_process_hal_file:s0
+/vendor/lib/rfsa/adsp/libQnnHtpV73Skel\.so                          u:object_r:same_process_hal_file:s0
 /vendor/lib64/camera/components/com\.qti\.stats\.aecxcore\.so       u:object_r:same_process_hal_file:s0
 /vendor/lib64/camera/components/com\.qti\.stats\.afc\.so            u:object_r:same_process_hal_file:s0
 /vendor/lib64/camera/components/com\.qti\.stats\.hafoverride\.so    u:object_r:same_process_hal_file:s0
 /vendor/lib64/camera/components/com\.qti\.stats\.pdlib\.so          u:object_r:same_process_hal_file:s0
 /vendor/lib64/com\.qti\.feature2\.hdr\.so                           u:object_r:same_process_hal_file:s0
 /vendor/lib64/com\.qti\.feature2\.rawhdr\.so                        u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_ai_moon\.so                                u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarc\.ion\.so                                       u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_aiscenedetection\.so                       u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_beautyshot\.so                             u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_dark_vision_raw\.so                        u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_dualcam_refocus_image\.so                  u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_dualcam_refocus_preview\.so                u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_lensstaindetection\.so                     u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_panorama\.so                               u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_portrait_distortion_correction\.so         u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_qnnhtp\.so                                 u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_scbokeh_image\.so                          u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_scbokeh_video\.so                          u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_tfe_grf\.so                                u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_tfe_sn_front\.so                           u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_tfe_sn\.so                                 u:object_r:same_process_hal_file:s0
+/vendor/lib64/libarcsoft_tfe_super_resolution\.so                   u:object_r:same_process_hal_file:s0
 /vendor/lib64/libarcsoft_tfe_hdr\.so                                u:object_r:same_process_hal_file:s0
 /vendor/lib64/libarcsoft_tfe_hdr_front\.so                          u:object_r:same_process_hal_file:s0
 /vendor/lib64/libcamxtintlessalgo\.so                               u:object_r:same_process_hal_file:s0
 /vendor/lib64/libipebpsstriping\.so                                 u:object_r:same_process_hal_file:s0
 /vendor/lib64/libjpege\.so                                          u:object_r:same_process_hal_file:s0
+/vendor/lib64/libmpbase\.so                                         u:object_r:same_process_hal_file:s0
+/vendor/lib64/libnoteengine\.so                                     u:object_r:same_process_hal_file:s0
+/vendor/lib64/libQnnHtp\.so                                         u:object_r:same_process_hal_file:s0
+/vendor/lib64/libQnnHtpV73Stub\.so                                  u:object_r:same_process_hal_file:s0
+/vendor/lib64/libQnnSystem\.so                                      u:object_r:same_process_hal_file:s0
 /vendor/lib64/libtfestriping\.so                                    u:object_r:same_process_hal_file:s0
 /vendor/lib64/libvega_common\.so                                    u:object_r:same_process_hal_file:s0
 /vendor/lib64/libwa_sat\.so                                         u:object_r:same_process_hal_file:s0
+
+# Camera postproc
+/vendor/lib64/vendor\.qti\.hardware\.camera\.postproc@1\.0-nothing\.so      u:object_r:same_process_hal_file:s0
 
 # Fingerprint
 /dev/goodix_fp                                                              u:object_r:fingerprint_device:s0

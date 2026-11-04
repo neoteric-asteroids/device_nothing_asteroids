@@ -343,8 +343,11 @@ vendor/lib64/vendor.qti.latencyaidlservice-V1-ndk.so;MODULE_SUFFIX=_vendor
 odm/overlayfs_origin/base/etc/camera/camxoverridesettings.txt
 odm/overlayfs_origin/pro/etc/camera/camxoverridesettings.txt
 system_ext/etc/permissions/advancedSample_camera_extensions.xml
+system_ext/etc/permissions/com.nothing.feature.xml
+system_ext/etc/permissions/com.nothing.feature_qcom.xml
 system_ext/framework/androidx.camera.extensions.impl.advanced.jar;MAKE_COPY_RULE_ONLY
 system_ext/lib64/libencoderjpeg_jni.so
+vendor/bin/hw/vendor.noth.hardware.camera-service
 vendor/bin/hw/vendor.qti.camera.provider-service_64
 vendor/etc/camera/ancsat/sat_mecp.bin
 vendor/etc/camera/ancsat/sat_mecp_plus.bin
@@ -471,7 +474,9 @@ vendor/etc/camera/sdk_params_front.json
 vendor/etc/camera/vidhance.lic
 vendor/etc/camera/vidhance_calibration
 vendor/etc/camera/vidhance_calibration_Plus
+vendor/etc/init/vendor.noth.hardware.camera-service.rc
 vendor/etc/init/vendor.qti.camera.provider-service_64.rc
+vendor/etc/vintf/manifest/vendor.noth.hardware.camera-service.xml
 vendor/etc/vintf/manifest/vendor.qti.camera.offlinecamera-impl.xml
 vendor/etc/vintf/manifest/vendor.qti.camera.postproc-impl.xml
 vendor/etc/vintf/manifest/vendor.qti.camera.provider.xml
@@ -715,6 +720,7 @@ vendor/lib64/hw/camera.qcom.so
 vendor/lib64/hw/com.qti.chi.offline.so
 vendor/lib64/hw/com.qti.chi.override.so;DISABLE_DEPS
 vendor/lib64/libQnnHtp.so
+vendor/lib64/libQnnHtpV73Stub.so
 vendor/lib64/libQnnSystem.so
 vendor/lib64/libaidenoiser.so
 vendor/lib64/libaidenoiserv2.so
@@ -820,9 +826,17 @@ vendor/lib64/libvideoml.so
 vendor/lib64/libvidhance.so
 vendor/lib64/libwa_opticalzoomfactor.so
 vendor/lib64/libwa_sat.so
+vendor/lib64/vendor.noth.hardware.camera-service-impl.so
+vendor/lib64/vendor.noth.hardware.camera-V1-ndk.so
 vendor/lib64/vendor.qti.hardware.camera.aon-service-impl.so
 vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so
+vendor/lib64/vendor.qti.hardware.camera.postproc@1.0.so:vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-nothing.so;FIX_SONAME
+
+# Camera watermark fonts
+vendor/etc/camera/NdotFont/Ndot-55.otf
+vendor/etc/camera/Robotofont/Roboto-55.ttf
+vendor/etc/camera/SansCJKFont/NotoSansCJK.ttc
 
 # Charging
 vendor/etc/charger_fw_fstab.qti

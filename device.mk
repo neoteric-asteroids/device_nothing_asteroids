@@ -189,6 +189,8 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
     persist.vendor.cne.feature=1
 
 # Camera
+$(call inherit-product, vendor/nothing/camera/nothing-camera.mk)
+
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.concurrent.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.concurrent.xml \
     frameworks/native/data/etc/android.hardware.camera.flash-autofocus.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.flash-autofocus.xml \
@@ -389,6 +391,7 @@ PRODUCT_PACKAGES += \
     init.asteroids.hw.rc \
     init.asteroids.nfc.sh \
     init.asteroids.rc \
+    init.nothing.camera.rc \
     init.target.rc \
     ueventd.asteroids.rc \
 
@@ -484,6 +487,11 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.build.nothing.feature.diff.product.AsteroidsProIND=0x10000000000000000000000L \
     ro.build.nothing.feature.diff.product.AsteroidsProTUR=0x20100000000000000000000000L \
     ro.build.nothing.feature.diff.product.AsteroidsTUR=0x20000000000000000000000000L
+
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.nothing.feature.base=0x600800001004458438124a040106b4247b97ffL \
+    ro.vendor.nothing.feature.diff.device.Asteroids=0x240001a38fc01acc038d140ad44002d0842080L \
+    ro.vendor.nothing.feature.diff.plus.Asteroids=0x4000000000000000000000L
 
 # nt-fwk
 $(call inherit-product, hardware/nothing/nt-fwk/nt-fwk.mk)

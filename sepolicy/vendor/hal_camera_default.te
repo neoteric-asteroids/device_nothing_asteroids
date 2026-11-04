@@ -1,1 +1,17 @@
 allow hal_camera_default vendor_ntf_file:file r_file_perms;
+
+hal_server_domain(hal_camera_default, vendor_hal_noth_camera)
+
+# The QTI provider and Nothing camera service share this domain.
+binder_call(hal_camera_default, hal_camera_default)
+allow hal_camera_default fwk_camera_service:service_manager find;
+allow hal_camera_default fwk_camera_hwservice:hwservice_manager find;
+allow hal_camera_default hidl_token_hwservice:hwservice_manager find;
+
+get_prop(hal_camera_default, camera_config_prop)
+set_prop(hal_camera_default, vendor_nothing_camera_prop)
+allow hal_camera_default proc_meminfo:file r_file_perms;
+
+allow hal_camera_default vendor_data_file:dir create_dir_perms;
+allow hal_camera_default vendor_data_file:file create_file_perms;
+allow hal_camera_default vendor_camera_data_file:lnk_file { read getattr };
