@@ -67,8 +67,8 @@ static bool primitiveToEffect(CompositePrimitive p, uint32_t* id, int32_t* durat
 
 static uint8_t scaleToAmplitude(float scale) {
     uint8_t amplitude = (uint8_t)std::lround(powf(scale, COMPOSE_SCALE_GAMMA) * 0xff);
-    if (scale > 0.0f && amplitude < 2) {
-        amplitude = 2;
+    if (scale > 0.0f && amplitude < 100) {
+        amplitude = 100;
     }
     return amplitude;
 }
@@ -283,6 +283,7 @@ ndk::ScopedAStatus Vibrator::compose(const std::vector<CompositeEffect>& composi
     uint32_t gen = ++gComposeGen;
     std::thread([=] {
         updateF0();
+        CompositePrimitive prevPrimitive = CompositePrimitive::NOOP;
         for (const auto& e : composite) {
             uint32_t id;
             int32_t ms;
@@ -293,9 +294,15 @@ ndk::ScopedAStatus Vibrator::compose(const std::vector<CompositeEffect>& composi
                 if (gComposeGen.load() != gen) return;
             }
             if (!primitiveToEffect(e.primitive, &id, &ms)) continue;
+            // Collapse consecutive 0-delay ticks into one so that its perceptible
+            if (e.primitive == CompositePrimitive::LOW_TICK && e.delayMs == 0 &&
+                prevPrimitive == CompositePrimitive::LOW_TICK) {
+                continue;
+            }
             aac_vibra_setAmplitude(scaleToAmplitude(e.scale));
             aac_vibra_looper_prebaked_effect(id, RICHTAP_JND_STRENGTH);
             usleep(ms * 1000);
+            prevPrimitive = e.primitive;
         }
         if (callback != nullptr && gComposeGen.load() == gen) {
             callback->onComplete();
