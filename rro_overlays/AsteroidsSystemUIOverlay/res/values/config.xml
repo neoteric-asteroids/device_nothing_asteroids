@@ -3,4 +3,7 @@
     <!-- Should we vibrate on an icon animation of the shelf. This should only be active if the
      vibrator is capable of subtle vibrations -->
     <bool name="config_vibrateOnIconAnimation">false</bool>
+
+    <!-- Position of the volume dialog on screen. 19 corresponds to LEFT|CENTER_VERTICAL -->
+    <integer name="volume_dialog_gravity">19</integer>
 </resources>
