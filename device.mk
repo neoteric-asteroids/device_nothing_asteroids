@@ -294,6 +294,10 @@ PRODUCT_VENDOR_PROPERTIES += \
 PRODUCT_PACKAGES += \
     NothingDoze
 
+# Essential Key
+PRODUCT_PACKAGES += \
+    EssentialKey
+
 # eUICC
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/default-permissions-com.google.android.euicc.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/default-permissions/default-permissions-com.google.android.euicc.xml \
