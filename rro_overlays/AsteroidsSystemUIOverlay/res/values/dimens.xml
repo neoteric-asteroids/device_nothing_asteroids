@@ -9,8 +9,13 @@
     <!-- The padding on the top of the statusbar (usually 0). -->
     <dimen name="status_bar_padding_top">20px</dimen>
 
-    <!-- The padding on the start of the status bar. -->
-    <dimen name="status_bar_padding_start">35px</dimen>
+    <!-- Match stock NOS status bar content insets. -->
+    <dimen name="rounded_corner_content_padding">32dp</dimen>
+
+    <!-- Horizontal spacing comes from the symmetric safe insets above. -->
+    <dimen name="status_bar_padding_start">0dp</dimen>
+    <dimen name="status_bar_padding_end">0dp</dimen>
+    <dimen name="status_bar_icons_padding_end">0dp</dimen>
 
     <!-- Microns/ums (1000 um = 1mm) per pixel for the given device. If unspecified, UI that
          relies on this value will not be sized correctly. -->

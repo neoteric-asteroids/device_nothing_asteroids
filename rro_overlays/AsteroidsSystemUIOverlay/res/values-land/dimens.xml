@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="rounded_corner_content_padding">67.5dp</dimen>
+
+    <!-- The inset already provides horizontal spacing for statusbar contents. -->
+    <dimen name="status_bar_padding_start">0dp</dimen>
+    <dimen name="status_bar_padding_end">0dp</dimen>
+    <dimen name="status_bar_icons_padding_end">0dp</dimen>
+
+    <dimen name="status_bar_padding_top">0dp</dimen>
+</resources>
