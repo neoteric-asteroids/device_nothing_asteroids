@@ -99,6 +99,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so',
     ): blob_fixup()
         .replace_needed('vendor.qti.hardware.camera.postproc@1.0.so', 'vendor.qti.hardware.camera.postproc@1.0-nothing.so'),
+    'vendor/lib64/libcamerapostproc.so': blob_fixup()
+        .sig_replace('41 FD FF F0 21 A8 19 91 22 FD FF F0 42 54 02 91', 'C1 8D D5 50 7F BA 03 B9'),
     (
         'vendor/lib64/libcapiv2uvvendor.so',
         'vendor/lib64/liblistensoundmodel2vendor.so',
