@@ -661,6 +661,7 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.mbms.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.mbms.xml
 
 PRODUCT_PACKAGES += \
+    QtiTelephonyServiceCompat \
     extphonelib \
     extphonelib-product \
     extphonelib.xml \
