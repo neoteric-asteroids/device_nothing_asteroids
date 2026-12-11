@@ -33,13 +33,19 @@ on post-fs-data
     setprop ro.media.xml_variant.profiles "_volcano_v1_${ro.boot.pbid}"
 
 on early-boot
-    chmod 660 /sys/devices/platform/soc/8c0000.qcom,qupv3_1_geni_se/880000.i2c/i2c-7/7-003a/leds/aw20036_led/dev_color
-    chown system system /sys/devices/platform/soc/8c0000.qcom,qupv3_1_geni_se/880000.i2c/i2c-7/7-003a/leds/aw20036_led/dev_color
-
-    chmod 660 /sys/devices/platform/soc/8c0000.qcom,qupv3_1_geni_se/880000.i2c/i2c-7/7-003a/leds/aw20036_led/operating_mode
-    chown system system /sys/devices/platform/soc/8c0000.qcom,qupv3_1_geni_se/880000.i2c/i2c-7/7-003a/leds/aw20036_led/operating_mode
-    chmod 660 /sys/devices/platform/soc/8c0000.qcom,qupv3_1_geni_se/880000.i2c/i2c-7/7-003a/leds/aw20036_led/frame_brightness
-    chown system system /sys/devices/platform/soc/8c0000.qcom,qupv3_1_geni_se/880000.i2c/i2c-7/7-003a/leds/aw20036_led/frame_brightness
+    # The Lights HAL reads the shell color as soon as the hal class starts.
+    chown system system /mnt/vendor/persist/color
+    chmod 444 /mnt/vendor/persist/color
+    chown system system /sys/class/leds/aw20036_led/dev_color
+    chmod 660 /sys/class/leds/aw20036_led/dev_color
+    chown system system /sys/class/leds/aw20036_led/operating_mode
+    chmod 664 /sys/class/leds/aw20036_led/operating_mode
+    chown system system /sys/class/leds/aw20036_led/frame_brightness
+    chmod 220 /sys/class/leds/aw20036_led/frame_brightness
+    chown system system /sys/class/leds/aw20036_led/all_white_brightness
+    chmod 220 /sys/class/leds/aw20036_led/all_white_brightness
+    chown system system /sys/class/leds/aw20036_led/always_on
+    chmod 664 /sys/class/leds/aw20036_led/always_on
 
 on boot
     chown system system /sys/devices/platform/soc/8c0000.qcom,qupv3_1_geni_se/880000.i2c/i2c-7/7-003a/leds/aw20036_led/factory_test
@@ -53,21 +59,10 @@ on boot
     chmod 220 /sys/class/leds/aw20036_led/all_brightness
     chown system system /sys/class/leds/aw20036_led/imax
     chmod 664 /sys/class/leds/aw20036_led/imax
-    chown system system /sys/class/leds/aw20036_led/frame_brightness
-    chmod 220 /sys/class/leds/aw20036_led/frame_brightness
-    chown system system /sys/class/leds/aw20036_led/operating_mode
-    chmod 664 /sys/class/leds/aw20036_led/operating_mode
-    chown system system /sys/class/leds/aw20036_led/all_white_brightness
-    chmod 220 /sys/class/leds/aw20036_led/all_white_brightness
-    chown system system /sys/class/leds/aw20036_led/always_on
-    chmod 664 /sys/class/leds/aw20036_led/always_on
     chown system system /sys/class/leds/aw20036_led/factory_test
     chmod 664 /sys/class/leds/aw20036_led/factory_test
     chown system system /sys/class/leds/aw20036_led/single_brightness
     chown system system /sys/class/leds/aw20036_led/vip_notification
-    chown system system /sys/class/leds/aw20036_led/dev_color
-    chown system system /mnt/vendor/persist/color
-    chmod 444 /mnt/vendor/persist/color
 
     mkdir data/vendor/fpdump 0777 system system
     restorecon /data/vendor/fpdump
