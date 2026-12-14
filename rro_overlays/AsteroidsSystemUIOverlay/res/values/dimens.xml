@@ -34,4 +34,7 @@
     <dimen name="keyguard_affordance_horizontal_offset">24dp</dimen>
     <dimen name="keyguard_affordance_vertical_offset">18dp</dimen>
 
+    <!-- Notification shade / QS wallpaper blur radius. AOSP defaults to 34dp -->
+    <dimen name="max_shade_window_blur_radius">13dp</dimen>
+
 </resources>
