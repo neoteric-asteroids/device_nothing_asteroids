@@ -20,6 +20,7 @@ from extract_utils.main import (
 
 namespace_imports = [
     'vendor/nothing/camera',
+    'vendor/qcom/common/system/perf',
     'vendor/qcom/common/vendor/perf-legacy',
 ]
 

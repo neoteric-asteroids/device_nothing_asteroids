@@ -1482,6 +1482,9 @@ system_ext/etc/init/qspa_system.rc
 system_ext/etc/qspa/qspa_default.rc
 vendor/etc/vintf/manifest/qspa/qspa-nav.xml
 
+# QSPM (trigger)
+system_ext/lib64/libtrigger-handler.so
+
 # RemoteFS
 vendor/bin/rmt_storage
 vendor/etc/init/vendor.qti.rmt_storage.rc
