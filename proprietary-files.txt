@@ -1177,6 +1177,7 @@ vendor/bin/init.kernel.post_boot-volcano_4_3_0.sh
 vendor/bin/init.kernel.post_boot-volcano_default_4_3_1.sh
 vendor/bin/init.kernel.post_boot.sh
 vendor/bin/init.qti.kernel.sh
+vendor/bin/system_dlkm_modprobe.sh
 vendor/bin/vendor_modprobe.sh
 vendor/etc/init/hw/init.qti.kernel.rc
 
