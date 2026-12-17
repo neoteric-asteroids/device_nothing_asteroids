@@ -396,12 +396,21 @@ PRODUCT_VENDOR_PROPERTIES += \
 PRODUCT_PACKAGES += \
     fstab.default \
     fstab.default.vendor_ramdisk \
+    fstab.zram.2g \
     init.asteroids.hw.rc \
     init.asteroids.nfc.sh \
     init.asteroids.rc \
+    init.class_main.sh \
     init.nothing.camera.rc \
+    init.qcom.early_boot.sh \
+    init.qcom.post_boot.sh \
+    init.qcom.rc \
+    init.qcom.recovery.rc \
+    init.qcom.sh \
     init.target.rc \
+    system_dlkm_modprobe.sh \
     ueventd.asteroids.rc \
+    ueventd.qcom.rc
 
 # Kernel
 PRODUCT_COPY_FILES += \
@@ -593,7 +602,6 @@ PRODUCT_PACKAGES += \
 # QTI Components
 TARGET_COMMON_QTI_COMPONENTS := \
     bt \
-    init \
     perf \
     wfd \
     wlan
