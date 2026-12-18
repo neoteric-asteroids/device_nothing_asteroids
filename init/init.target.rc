@@ -106,6 +106,18 @@ on post-fs-data
 on early-boot
     verity_update_state
 
+on late-init
+    mkdir /dev/cpuset/ntcam-algo
+    copy /dev/cpuset/cpus /dev/cpuset/ntcam-algo/cpus
+    copy /dev/cpuset/mems /dev/cpuset/ntcam-algo/mems
+    chown system camera /dev/cpuset/ntcam-algo
+    chown system camera /dev/cpuset/ntcam-algo/cgroup.procs
+    chown system camera /dev/cpuset/ntcam-algo/cpus
+    chown system system /dev/cpuset/ntcam-algo/tasks
+    chmod 0664 /dev/cpuset/ntcam-algo/cgroup.procs
+    chmod 0664 /dev/cpuset/ntcam-algo/cpus
+    chmod 0664 /dev/cpuset/ntcam-algo/tasks
+
 on boot
     write /dev/cpuset/audio-app/cpus 0-1
     # Add a cpuset for the camera daemon
