@@ -47,10 +47,6 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
-    'system_ext/etc/seccomp_policy/tcmd.policy': blob_fixup()
-        .add_line_if_missing('lseek: 1'),
-    'system_ext/lib64/vendor.qti.hardware.qccsyshal@1.2-halimpl.so': blob_fixup()
-        .replace_needed('libprotobuf-cpp-full.so', 'libprotobuf-cpp-full-21.7.so'),
     'vendor/bin/qcc-vendor': blob_fixup()
         .add_needed('libbinder_shim.so'),
     'vendor/bin/qms': blob_fixup()
@@ -69,7 +65,9 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .replace_needed('vendor.qti.hardware.camera.postproc@1.0.so', 'vendor.qti.hardware.camera.postproc@1.0-nothing.so'),
     'vendor/lib64/libcamerapostproc.so': blob_fixup()
-        .sig_replace('41 FD FF F0 21 A8 19 91 22 FD FF F0 42 54 02 91', 'C1 8D D5 50 7F BA 03 B9'),
+        .sig_replace('41 FD FF 90 21 48 0E 91 02 FD FF F0 42 F0 1D 91', 'E1 ED D3 50 7F BA 03 B9'),
+    'vendor/lib64/hw/libproviderextension.so': blob_fixup()
+        .replace_needed('android.hardware.graphics.allocator-V2-ndk.so', 'android.hardware.graphics.allocator-V1-ndk.so'),
     (
         'vendor/lib64/libcapiv2uvvendor.so',
         'vendor/lib64/liblistensoundmodel2vendor.so',

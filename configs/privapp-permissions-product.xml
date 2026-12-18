@@ -17,9 +17,11 @@
         <permission name="android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS" />
         <permission name="android.permission.FOREGROUND_SERVICE" />
         <permission name="android.permission.INTERNET" />
+        <permission name="android.permission.MANAGE_SUBSCRIPTION_PLANS" />
         <permission name="android.permission.MODIFY_PHONE_STATE" />
         <permission name="android.permission.READ_NETWORK_USAGE_HISTORY" />
         <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
+        <permission name="android.permission.READ_SUBSCRIPTION_PLANS" />
         <permission name="android.permission.REAL_GET_TASKS" />
         <permission name="android.permission.REBOOT" />
         <permission name="android.permission.RECEIVE_BOOT_COMPLETED" />

@@ -492,9 +492,10 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
 
 # Nothing features
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
-    ro.build.nothing.feature.base=0x600800001004458438124a040106b4247b97ffL \
-    ro.build.nothing.feature.diff.device.Asteroids=0x240001a38fc01acc038d140ad44002d0842080L \
+    ro.build.nothing.feature.base=0xe24800001004458438124a040106b4247b97ffL \
+    ro.build.nothing.feature.diff.device.Asteroids=0x5641001a38fc01acc038d140ad44002d0842080L \
     ro.build.nothing.feature.diff.plus.Asteroids=0x4000000000000000000000L \
+    ro.build.nothing.feature.diff.product.Asteroids=0x0 \
     ro.build.nothing.feature.diff.product.AsteroidsEEA=0x8000000000000000000000L \
     ro.build.nothing.feature.diff.product.AsteroidsIND=0x10000000000000000000000L \
     ro.build.nothing.feature.diff.product.AsteroidsJPN=0x120000000000000000000000L \
@@ -505,9 +506,10 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.build.nothing.feature.diff.product.AsteroidsTUR=0x20000000000000000000000000L
 
 PRODUCT_VENDOR_PROPERTIES += \
-    ro.vendor.nothing.feature.base=0x600800001004458438124a040106b4247b97ffL \
-    ro.vendor.nothing.feature.diff.device.Asteroids=0x240001a38fc01acc038d140ad44002d0842080L \
-    ro.vendor.nothing.feature.diff.plus.Asteroids=0x4000000000000000000000L
+    ro.vendor.nothing.feature.base=0xe24800001004458438124a040106b4247b97ffL \
+    ro.vendor.nothing.feature.diff.device.Asteroids=0xaa0f801acc038d140ad44002d8842080L \
+    ro.vendor.nothing.feature.diff.plus.Asteroids=0x4000000000000000000000L \
+    ro.vendor.nothing.feature.diff.product.Asteroids=0x0
 
 # nt-fwk
 $(call inherit-product, hardware/nothing/nt-fwk/nt-fwk.mk)
@@ -629,7 +631,7 @@ PRODUCT_PACKAGES += \
     android.hardware.secure_element-service.thales
 
 # Security
-BOOT_SECURITY_PATCH := 2025-12-05
+BOOT_SECURITY_PATCH := 2026-11-05
 INIT_BOOT_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 
