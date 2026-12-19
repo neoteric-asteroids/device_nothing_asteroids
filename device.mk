@@ -398,7 +398,6 @@ PRODUCT_VENDOR_PROPERTIES += \
 PRODUCT_PACKAGES += \
     fstab.default \
     fstab.default.vendor_ramdisk \
-    fstab.zram.2g \
     init.asteroids.hw.rc \
     init.asteroids.nfc.sh \
     init.asteroids.rc \
@@ -412,6 +411,15 @@ PRODUCT_PACKAGES += \
     init.target.rc \
     ueventd.asteroids.rc \
     ueventd.qcom.rc
+
+# ZRAM / MMD (memory management daemon)
+PRODUCT_PRODUCT_PROPERTIES += \
+    mmd.zram.enabled=true \
+    mmd.zram.comp_algorithm=lz4 \
+    mmd.zram.device_priority=32767 \
+    mmd.zram.size=75% \
+    mmd.zram.recompression.enabled=true \
+    mmd.zram.recompression.algorithm=zstd
 
 # Kernel
 PRODUCT_COPY_FILES += \

@@ -68,8 +68,6 @@ on boot
     restorecon /data/vendor/fpdump
 
 on property:sys.boot_completed=1
-    swapon_all /odm/etc/fstab.zram.2g
-
     write /dev/cpuset/background/cpus 0-2
     write /dev/cpuset/system-background/cpus 0-5
 
