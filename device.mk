@@ -294,6 +294,10 @@ PRODUCT_VENDOR_PROPERTIES += \
     vendor.gralloc.disable_ubwc=0 \
     vendor.gralloc.enable_logs=0
 
+# Task profiles
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json
+
 # Doze
 PRODUCT_PACKAGES += \
     NothingDoze
