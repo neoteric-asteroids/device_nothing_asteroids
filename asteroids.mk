@@ -19,6 +19,9 @@ TARGET_BOOT_ANIMATION_RES := 1080
 
 PRODUCT_GMS_CLIENTID_BASE := android-nothing
 
+# Declare updates support
+IS_OFFICIAL := true
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Nothing/Asteroids/Asteroids:14/UKQ1.260129.001/2611061007:user/release-keys \
     DeviceName=Asteroids \
