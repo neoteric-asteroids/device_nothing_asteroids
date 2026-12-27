@@ -140,13 +140,6 @@
         <item>eutran,16</item>
     </string-array>
 
-    <!-- When each intermediate UDFPS enroll stage ends, as a fraction of total progress. -->
-    <string-array translatable="false" name="config_udfps_enroll_stage_thresholds">
-        <item>0.25</item>
-        <item>0.5</item>
-        <item>0.55</item>
-    </string-array>
-
     <!-- Boolean indicating whether display white balance is supported. -->
     <bool name="config_displayWhiteBalanceAvailable">false</bool>
 
